@@ -1,7 +1,8 @@
 # The World Today — Sunday 6 December 2026
 
-[![Rank](https://make.fun/badge/news-image-20261206/bal-mond/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
-[![Reward](https://make.fun/badge/news-image-20261206/bal-mond/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/bal-mond/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/bal-mond/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A newspaper front page summing up the world's news of **Sunday 6 December 2026**:
 32 dated, sourced stories from 6 continents, 13 pictured scenes, a world map
